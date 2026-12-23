@@ -43,6 +43,9 @@ scope and reference prices.
   `OFFERINGS/mamasan-partner-menu/cometime-joint-packages.md`. Since 2026-11-04 its FAQ is also a source LINE FoZone
   reads, under the same `faq-v1` contract as `/faq/` plus `data-fozone-topic` on `<main>`; the joint-package Q&A lives
   only here, not in `/faq/`. The hero carries no price, and neither does the share preview (`<title>`, `description`, `og:*`, `og-cometime.jpg`), because LINE and Telegram show it first (mamasan: prices go last)
+- `/map/` - 四分之三地圖 (added 2026-12-23): starts from the visitor's situation, not from our product list, and carries the
+  one in-use company case (an international plastics-machinery trading company, unnamed). It is the first page LINE FoZone
+  reads when introducing 四分之三 (`faq-v1` + `data-fozone-topic`); only things we can say in public go in. Styles: `assets/css/map.css`
 - `/faq/` - "what is it, where is it" for the books, the Hub and its works, the protocol, research and open events; each answer
   points to that thing's own page instead of restating it. It is also the second source LINE FoZone reads
   (`data-fozone-corpus="faq-v1"`); the markup contract is Control-Room

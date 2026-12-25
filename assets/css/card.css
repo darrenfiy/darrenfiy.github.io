@@ -311,7 +311,8 @@ img { display: block; max-width: 100%; height: auto; }
   border: 1px solid var(--line);
   box-shadow: 0 16px 40px rgba(31, 27, 24, 0.06);
 }
-.panel h2 {
+.panel h2,
+.panel-title {
   margin: 0;
   font-family: var(--serif);
   font-size: 17px;

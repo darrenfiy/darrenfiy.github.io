@@ -76,6 +76,8 @@ scope and reference prices.
   `wiki.three-quarters.net` for people, GitHub as the source, MCP for AI). Since the 2026-10-01 decision the wiki *is*
   the protocol, so the site no longer lists a separate "knowledge base" / "Wiki" in navigation or footers
 - `/fozone-manager/` - restricted, read-only Facebook OAuth connection for authorized administrators and Meta App Review
+- `/card/` - the three e-cards on one page (added 2026-12-25; `noindex`). `404.html` links to it; its paths start with `/`
+  because GitHub Pages serves it at any depth
 - `/card/alisha/`, `/card/darren/`, `/card/fozone/` - e-cards (added 2026-10-07): one phone page per person with a
   flippable card, a "save to contacts" `.vcf`, a QR code and a share button. They carry `noindex` and are not in
   the sitemap or navigation; they are handed out person to person. Shared styles and script are

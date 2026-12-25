@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>燈牆｜四分之三</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700&display=swap">
+  <link rel="stylesheet" href="seat.css?v=1226a">
+  <script src="seat.js?v=1226a" defer></script>
+</head>
+<body class="app">
+  <aside class="rail">
+    <a class="brand" href="index.html">四分之三</a>
+    <nav class="rail-nav" aria-label="三個地方">
+      <a href="table.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 14h20M5 14v6M19 14v6"/><circle class="dot" cx="12" cy="8" r="3"/><circle cx="12" cy="8" r="3"/></svg>長桌</a>
+      <a href="wall.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V11a7 7 0 0 1 14 0v10z"/><circle class="dot" cx="12" cy="14" r="3"/><circle cx="12" cy="14" r="3"/></svg>燈牆</a>
+      <a href="desk.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><rect class="dot" x="8" y="6" width="8" height="5" rx="1"/><path d="M8 6h8v5H8zM8 15h8M8 18h4"/></svg>我的工作檯</a>
+    </nav>
+    <div class="rail-me"><span data-lamp="songguo"></span><p>松果</p></div>
+  </aside>
+
+  <main class="room">
+    <header class="room-head">
+      <h1>燈牆</h1>
+      <p>一人一盞，照坐下來的先後掛。點一盞，認識她。</p>
+    </header>
+    <ul class="wall" id="wall"></ul>
+  </main>
+
+  <dialog id="person" aria-labelledby="person-name"></dialog>
+
+  <p class="proto">預覽原型，還沒開放｜人物為虛構</p>
+</body>
+</html>

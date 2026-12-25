@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>長桌｜四分之三</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700&display=swap">
+  <link rel="stylesheet" href="seat.css?v=1226a">
+  <script src="seat.js?v=1226a" defer></script>
+</head>
+<body class="app">
+  <aside class="rail">
+    <a class="brand" href="index.html">四分之三</a>
+    <nav class="rail-nav" aria-label="三個地方">
+      <a href="table.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 14h20M5 14v6M19 14v6"/><circle class="dot" cx="12" cy="8" r="3"/><circle cx="12" cy="8" r="3"/></svg>長桌</a>
+      <a href="wall.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V11a7 7 0 0 1 14 0v10z"/><circle class="dot" cx="12" cy="14" r="3"/><circle cx="12" cy="14" r="3"/></svg>燈牆</a>
+      <a href="desk.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><rect class="dot" x="8" y="6" width="8" height="5" rx="1"/><path d="M8 6h8v5H8zM8 15h8M8 18h4"/></svg>我的工作檯</a>
+    </nav>
+    <div class="rail-me"><span data-lamp="songguo"></span><p>松果</p></div>
+  </aside>
+
+  <main class="room">
+    <header class="room-head">
+      <h1>長桌</h1>
+      <p>這裡說的話，整桌都聽得到。</p>
+    </header>
+
+    <div data-board></div>
+
+    <section class="talk" id="table-log" aria-label="長桌上的對話">
+      <p class="day">星期二晚上</p>
+
+      <article class="sheet">
+        <div class="sheet-top"><span data-lamp="fozone"></span>佛佐，這週一題</div>
+        <h2>客人第一次來，開口第一句是什麼？</h2>
+        <p class="words">不用想漂亮的，照她說的寫就好。</p>
+        <button class="btn btn-small" type="button" id="answer">我也來答</button>
+      </article>
+
+      <article class="say" data-say="qingtai"><div><p class="who">青苔</p><p class="words">「我朋友叫我來的。」然後就坐著等我開口。</p></div></article>
+      <article class="say" data-say="xiaoman"><div><p class="who">小滿</p><p class="words">「我可以先聞聞看就好嗎？」</p></div></article>
+      <article class="say host" data-say="fozone"><div><p class="who">佛佐</p><p class="words">我聽起來，兩位客人都在找一個可以先坐下來的理由。妳們網站的第一個按鈕，也可以給她這樣一個理由。小滿的「挑一瓶」，要不要試試「先聞聞看」？</p></div></article>
+      <article class="say" data-say="xiaoman"><div><p class="who">小滿</p><p class="words">要！我怎麼沒想到。</p></div></article>
+
+      <p class="day">星期三晚上</p>
+
+      <article class="sheet">
+        <div class="sheet-top"><span data-lamp="fozone"></span>佛佐，介紹一位新來的</div>
+        <div class="meet">
+          <div class="niche-small"><span data-lamp="shiliu"></span></div>
+          <div>
+            <h2>石榴坐下來了</h2>
+            <a href="wall.html#shiliu">看她的燈</a>
+          </div>
+        </div>
+        <p class="words">她住在海邊，每天睡前寫三行字，現在也帶別人一起寫。</p>
+        <p class="words">紙鶴，妳也是用寫的。我先問過妳們兩位，都說想認識。</p>
+      </article>
+
+      <article class="say" data-say="shiliu"><div><p class="who">石榴</p><p class="words">大家好。我有點緊張，先喝口茶。</p></div></article>
+      <article class="say" data-say="zhihe"><div><p class="who">紙鶴</p><p class="words">歡迎！我第一天也是。妳的三行字，可以寫給別人嗎？</p></div></article>
+
+      <p class="day">今天</p>
+
+      <article class="say" data-say="yuejian"><div><p class="who">月見草</p><p class="words">我卡住了。客人問頌缽在做什麼，我每次都講一大串，她更不懂。</p></div></article>
+      <article class="say host" data-say="fozone"><div><p class="who">佛佐</p><p class="words">先不解釋缽。妳第一次聽到它，是什麼感覺？</p></div></article>
+      <article class="say" data-say="yuejian"><div><p class="who">月見草</p><p class="words">像有人把房間的燈關小一點。</p></div></article>
+
+      <article class="sheet">
+        <div class="sheet-top"><span data-lamp="fozone"></span>佛佐，當場答</div>
+        <h2>「像有人把房間的燈關小一點。」</h2>
+        <p class="words">下次就說這句，再告訴她要多久、坐著還是躺著。她聽得懂，也知道會發生什麼。</p>
+        <p class="words">月見草，這句很適合放在妳網站的第一行。想放，到妳的工作檯跟我說一聲。</p>
+      </article>
+
+      <article class="say" data-say="yunduo"><div><p class="who">雲朵</p><p class="words">我要回去改我的第一句了。</p></div></article>
+    </section>
+
+    <form class="compose" id="table-compose">
+      <label class="sr" for="table-text">說給整桌聽</label>
+      <textarea id="table-text" rows="1" placeholder="說給整桌聽"></textarea>
+      <button class="btn" type="submit">說</button>
+    </form>
+  </main>
+
+  <p class="proto">預覽原型，還沒開放｜人物為虛構</p>
+</body>
+</html>

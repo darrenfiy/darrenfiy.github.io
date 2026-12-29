@@ -30,7 +30,10 @@ scope and reference prices.
   做出來、留下紀錄的才算"); the three of us (Darren as founder/engineer/author, Alisha, FoZone), each linking to their
   `/card/`; what we build; company / association / personal work. The definitions and why they read this way are in
   Control-Room `PM/DECISIONS/2026-11-04-who-we-are-site-refresh.md`. Every page's main nav carries 關於／About
-- `/services/` - services, reference prices and who takes the work; the only public copy of service prices.
+- `/services/` - services and who takes the work. **Since 2026-12-29 no prices are shown and one-page work points to
+  Tongzhuo (`seat.three-quarters.net/#work`)** until Darren settles prices with Alisha; to bring the numbers back, revert
+  that day's commit. `/services/cometime/` keeps its own prices but nothing on the home or services page links to it.
+  Before that this page was the only public copy of service prices.
   Prices were reset on 2026-11-03 against real delivered work (Control-Room `PM/DECISIONS/2026-11-03-ai-era-pricing-reset.md`).
   The one-page section also names the Co Me Time × Three-Quarters joint package, which has its own page:
 - `/services/cometime/` - Co Me Time × Three-Quarters joint package (brand positioning session with Alisha + a one-page

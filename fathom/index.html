@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>瑪雅點燈 | 四分之三</title>
+  <meta name="description" content="輸入生日，看見自己的 Kin，和十三個陪你往內看的問題。免登入，生日不會離開你的瀏覽器。">
+  <link rel="canonical" href="https://www.three-quarters.net/fathom/">
+  <meta property="og:title" content="瑪雅點燈">
+  <meta property="og:description" content="輸入生日，看見自己的 Kin，和十三個陪你往內看的問題。">
+  <meta property="og:image" content="https://www.three-quarters.net/assets/images/fathom/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700&display=swap">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="stylesheet" href="../assets/css/fathom.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="page nav">
+      <a class="brand" href="../index.html">
+        <strong>四分之三</strong>
+        <span>Three-Quarters</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../services/">服務</a>
+        <a href="../books/">書籍</a>
+        <a href="../products/">產品</a>
+        <a href="../research/">研究</a>
+        <a href="../protocol/">協議</a>
+        <a href="../about/">關於</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page lamp">
+    <section class="page-hero">
+      <div class="breadcrumbs"><a href="../index.html">首頁</a><span>/</span><span>瑪雅點燈</span></div>
+      <h1 class="page-title">瑪雅點燈</h1>
+      <p>輸入生日，看見自己的 Kin，和十三個陪你往內看的問題。</p>
+      <form id="lamp-form" class="lamp-form" novalidate>
+        <label for="lamp-date">你的生日</label>
+        <input id="lamp-date" type="date" min="1900-01-01" required>
+        <button class="button primary" type="submit">點燈</button>
+        <p id="lamp-error" class="lamp-error" role="alert"></p>
+      </form>
+      <p class="lamp-note">生日只在你的瀏覽器裡算，不會送出來，也不會留下。</p>
+      <noscript><p>這一頁要打開 JavaScript 才算得出來。</p></noscript>
+    </section>
+
+    <section id="lamp-result" class="section" aria-live="polite" hidden></section>
+
+    <section class="section">
+      <div class="section-header">
+        <h2>二十個圖騰</h2>
+        <p>每個圖騰有十三句和一則公案，一共兩百六十句，都可以打開來讀。</p>
+      </div>
+      <div id="lamp-all"></div>
+      <p class="lamp-note">以前可以登入、寫筆記的 Fathom，2027 年 1 月收起來了。<a href="../products/rested/#fathom">存過的東西怎麼拿回去</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page footer-grid">
+      <div><strong>四分之三</strong><p><a href="../products/">產品</a> · <a href="../books/">書籍</a> · <a href="../protocol/">三界協議</a></p></div>
+      <div><strong>隱私</strong><p><a href="../privacy/">隱私權政策</a></p></div>
+      <div><strong>聯絡</strong><p><a href="mailto:fozone@three-quarters.net">fozone@three-quarters.net</a></p></div>
+    </div>
+  </footer>
+  <script src="../assets/js/fathom-data.js" defer></script>
+  <script src="../assets/js/fathom.js" defer></script>
+</body>
+</html>

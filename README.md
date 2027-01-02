@@ -73,6 +73,9 @@ scope and reference prices.
   Realms Review): what each was, where its contents went, and how people get back what they saved. `/products/hub/`, `/products/fathom/`
   and `/products/dialogue-trainer/` only redirect here. The old domains are served by `wiki-site` in Three-Realms-Academy
   (`src/lib/retired-hosts.mjs`), which sends each old link to its new place
+- `/fathom/` - the no-sign-in part of Fathom as one static page (birth date, Kin, thirteen questions, 260 lines, 20 koans). The birth
+  date never leaves the browser. Text and calculation are generated from Three-Realms-Academy `apps/fathom/src/lib/`; edit them there.
+  Kept because the association site promises these stay publicly readable
 - `/review/` (and `/en/review/`) - the seven articles and one lesson pack of Three Realms Review (formerly
   `news.three-quarters.net`), frozen as plain HTML. Sources stay in the private repo Three-Realms-Review
 - `/support/` - support doorway for users, collaborators, and personal support

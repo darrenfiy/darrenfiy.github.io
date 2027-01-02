@@ -1,0 +1,25 @@
+/* 瑪雅點燈的靜態版（/fathom/） */
+.lamp-form { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 26px; }
+.lamp-form label { font-weight: 700; }
+.lamp-form input { min-height: 48px; padding: 8px 14px; border: 1px solid var(--line); border-radius: var(--radius-md); background: #fffdf8; color: var(--ink); font: inherit; }
+.lamp-form button { min-height: 48px; cursor: pointer; font: inherit; }
+.lamp-error { flex-basis: 100%; margin: 0; color: var(--rose); }
+.lamp-error:empty { display: none; }
+.lamp-note { color: var(--muted); font-size: 0.95rem; }
+.lamp-note a { text-decoration: underline; text-underline-offset: 3px; }
+#lamp-result > h2 { margin: 44px 0 16px; }
+.lamp-head { scroll-margin-top: 96px; padding: clamp(24px, 5vw, 44px); border-radius: var(--radius-lg); background: #fffdf8; border: 1px solid var(--line); border-top: 6px solid var(--lamp, var(--gold)); }
+.lamp-head h2 { margin: 6px 0 14px; font-family: var(--serif); font-size: clamp(2rem, 7vw, 3.2rem); }
+.lamp-head p { max-width: 40em; line-height: 1.9; }
+.lamp-red { --lamp: #b5452f; } .lamp-white { --lamp: #b9b2a4; } .lamp-blue { --lamp: #2f5f86; } .lamp-yellow { --lamp: #d3a13a; }
+.lamp-cells { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); margin: 18px 0 0; padding: 0; list-style: none; }
+.lamp-cells li { padding: 20px 22px; border: 1px solid var(--line); border-radius: var(--radius-md); background: #fffdf8; }
+.lamp-cells li.is-you { outline: 2px solid var(--gold); }
+.lamp-cells small, .lamp-head small { color: var(--muted); }
+.lamp-cells h3 { margin: 6px 0 8px; font-family: var(--serif); font-size: 1.15rem; }
+.lamp-cells p { margin: 0; line-height: 1.85; }
+.lamp-koan, .lamp-seal { margin-top: 12px; border: 1px solid var(--line); border-radius: var(--radius-md); background: rgba(255, 253, 248, 0.8); }
+.lamp-koan > summary, .lamp-seal > summary { padding: 15px 20px; cursor: pointer; font-weight: 700; }
+.lamp-koan > p, .lamp-seal > p { max-width: 42em; margin: 0; padding: 0 20px 14px; line-height: 1.95; }
+.lamp-seal > .lamp-koan, .lamp-seal > .lamp-cells { margin: 0 16px 16px; }
+.lamp-reflection { color: var(--accent-strong); }

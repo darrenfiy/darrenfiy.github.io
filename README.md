@@ -49,7 +49,7 @@ scope and reference prices.
 - `/map/` - 四分之三地圖 (added 2026-12-23): starts from the visitor's situation, not from our product list, and carries the
   one in-use company case (an international plastics-machinery trading company, unnamed). It is the first page LINE FoZone
   reads when introducing 四分之三 (`faq-v1` + `data-fozone-topic`); only things we can say in public go in. Styles: `assets/css/map.css`
-- `/faq/` - "what is it, where is it" for the books, the Hub and its works, the protocol, research and open events; each answer
+- `/faq/` - "what is it, where is it" for the books, the retired works, the protocol, research and open events; each answer
   points to that thing's own page instead of restating it. It is also the second source LINE FoZone reads
   (`data-fozone-corpus="faq-v1"`); the markup contract is Control-Room
   `PM/PROPOSALS/26021-fozone-line-knowledge-layer/D7-FAQ-CONSUMER-CONTRACT-2026-10-05.md`
@@ -69,8 +69,12 @@ scope and reference prices.
   game's own bound assets (`assets/images/realms/`, see `SOURCES.md`). Its data handling is in `/privacy/#three-realms`
 - `/products/fozone/` - FoZone (佛佐之間): FoZone's home and the council room / reply desk; described publicly, no
   sign-in entrance (only Darren uses it)
-- `/products/dialogue-trainer/` - 言途 Dialogue Trainer product landing page
-- `/products/fathom/` - Fathom closed beta product landing page
+- `/products/rested/` (and `/en/products/rested/`) - the four works retired in 2027-01 (Hub, Fathom, Dialogue Trainer, Three
+  Realms Review): what each was, where its contents went, and how people get back what they saved. `/products/hub/`, `/products/fathom/`
+  and `/products/dialogue-trainer/` only redirect here. The old domains are served by `wiki-site` in Three-Realms-Academy
+  (`src/lib/retired-hosts.mjs`), which sends each old link to its new place
+- `/review/` (and `/en/review/`) - the seven articles and one lesson pack of Three Realms Review (formerly
+  `news.three-quarters.net`), frozen as plain HTML. Sources stay in the private repo Three-Realms-Review
 - `/support/` - support doorway for users, collaborators, and personal support
 - `/privacy/` - public privacy policy
 - `/terms/` - public terms of service

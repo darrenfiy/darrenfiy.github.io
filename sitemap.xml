@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.three-quarters.net/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://www.three-quarters.net/services/</loc>
@@ -14,11 +14,11 @@
   </url>
   <url>
     <loc>https://www.three-quarters.net/map/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://www.three-quarters.net/faq/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://www.three-quarters.net/about/</loc>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://www.three-quarters.net/books/</loc>
-    <lastmod>2026-07-14</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://www.three-quarters.net/books/protocol-body-autobiography/</loc>
@@ -46,23 +46,11 @@
   </url>
   <url>
     <loc>https://www.three-quarters.net/privacy/</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://www.three-quarters.net/products/dialogue-trainer/</loc>
-    <lastmod>2026-07-02</lastmod>
-  </url>
-  <url>
-    <loc>https://www.three-quarters.net/products/fathom/</loc>
-    <lastmod>2026-06-16</lastmod>
-  </url>
-  <url>
-    <loc>https://www.three-quarters.net/products/hub/</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://www.three-quarters.net/products/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://www.three-quarters.net/products/three-realms-online/</loc>
@@ -74,7 +62,7 @@
   </url>
   <url>
     <loc>https://www.three-quarters.net/protocol/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://www.three-quarters.net/publisher/</loc>
@@ -86,11 +74,11 @@
   </url>
   <url>
     <loc>https://www.three-quarters.net/support/</loc>
-    <lastmod>2026-09-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://www.three-quarters.net/terms/</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://www.three-quarters.net/en/books/</loc>
@@ -114,7 +102,7 @@
   </url>
   <url>
     <loc>https://www.three-quarters.net/en/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://www.three-quarters.net/en/services/</loc>
@@ -122,7 +110,7 @@
   </url>
   <url>
     <loc>https://www.three-quarters.net/en/faq/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://www.three-quarters.net/en/about/</loc>
@@ -130,23 +118,11 @@
   </url>
   <url>
     <loc>https://www.three-quarters.net/en/privacy/</loc>
-    <lastmod>2026-11-04</lastmod>
-  </url>
-  <url>
-    <loc>https://www.three-quarters.net/en/products/dialogue-trainer/</loc>
-    <lastmod>2026-06-16</lastmod>
-  </url>
-  <url>
-    <loc>https://www.three-quarters.net/en/products/fathom/</loc>
-    <lastmod>2026-06-16</lastmod>
-  </url>
-  <url>
-    <loc>https://www.three-quarters.net/en/products/hub/</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://www.three-quarters.net/en/products/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://www.three-quarters.net/en/products/three-realms-online/</loc>
@@ -158,7 +134,7 @@
   </url>
   <url>
     <loc>https://www.three-quarters.net/en/protocol/</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://www.three-quarters.net/en/publisher/</loc>
@@ -170,10 +146,90 @@
   </url>
   <url>
     <loc>https://www.three-quarters.net/en/support/</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://www.three-quarters.net/en/terms/</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.three-quarters.net/products/rested/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.three-quarters.net/en/products/rested/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.three-quarters.net/review/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.three-quarters.net/en/review/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.three-quarters.net/review/c2pa-provenance-truth/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.three-quarters.net/en/review/c2pa-provenance-truth/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.three-quarters.net/review/california-ai-auditor-registry/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.three-quarters.net/en/review/california-ai-auditor-registry/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.three-quarters.net/review/dear-soul-entry/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.three-quarters.net/en/review/dear-soul-entry/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.three-quarters.net/review/context-os-soul-slot-engineering/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.three-quarters.net/en/review/context-os-soul-slot-engineering/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.three-quarters.net/review/academy-apps-growth-history/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.three-quarters.net/en/review/academy-apps-growth-history/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.three-quarters.net/review/eu-ai-transparency-obligations/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.three-quarters.net/en/review/eu-ai-transparency-obligations/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.three-quarters.net/review/europe-digital-earth-phase-three/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.three-quarters.net/en/review/europe-digital-earth-phase-three/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.three-quarters.net/review/destination-earth-digital-twin-climate-risk/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.three-quarters.net/en/review/destination-earth-digital-twin-climate-risk/</loc>
+    <lastmod>2027-01-02</lastmod>
   </url>
 </urlset>

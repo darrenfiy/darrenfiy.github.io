@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Context OS 的魂位工程：當 AI 教練不再同時扮演 NPC | 四分之三</title>
+  <meta name="description" content="言途在 2026 年 5 月 18 日完成了一輪 AI 操作員的姿態工程：把 NPC Actor 和 AI 教練的身份、邊界、資訊食譜與輸出責任拆成可觀測、可替換、可校準的工程結構。值得標記的判斷有兩個 —— 一個關於 relational AI 的新基礎，一個關於玩家自由度的判準。">
+  <link rel="canonical" href="https://www.three-quarters.net/review/context-os-soul-slot-engineering/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://www.three-quarters.net/review/context-os-soul-slot-engineering/">
+  <link rel="alternate" hreflang="en" href="https://www.three-quarters.net/en/review/context-os-soul-slot-engineering/">
+  <meta property="og:title" content="Context OS 的魂位工程：當 AI 教練不再同時扮演 NPC">
+  <meta property="og:description" content="言途在 2026 年 5 月 18 日完成了一輪 AI 操作員的姿態工程：把 NPC Actor 和 AI 教練的身份、邊界、資訊食譜與輸出責任拆成可觀測、可替換、可校準的工程結構。值得標記的判斷有兩個 —— 一個關於 relational AI 的新基礎，一個關於玩家自由度的判準。">
+  <meta property="og:image" content="https://www.three-quarters.net/assets/images/review/2026-05-18-context-os-soul-slot-engineering.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700&display=swap">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/rested.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="page nav">
+      <a class="brand" href="../../index.html">
+        <strong>四分之三</strong>
+        <span>Three-Quarters</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../../services/">服務</a>
+        <a href="../../books/">書籍</a>
+        <a href="../../products/">產品</a>
+        <a href="../../research/">研究</a>
+        <a href="../../protocol/">協議</a>
+        <a href="../../about/">關於</a>
+        <a href="../../en/review/context-os-soul-slot-engineering/" lang="en" aria-label="Switch to English">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <article class="review-article">
+      <div class="breadcrumbs"><a href="../../index.html">首頁</a><span>/</span><a href="../">三界觀察報</a></div>
+      <h1 class="page-title">Context OS 的魂位工程：當 AI 教練不再同時扮演 NPC</h1>
+      <p class="review-meta">刊出 2026-05-18</p>
+      <figure><img src="../../assets/images/review/2026-05-18-context-os-soul-slot-engineering.jpg" alt="A glowing digital hand holds modular operator cards while an NPC actor, coach figure, and AI capsule are connected by streams of data."><figcaption>AI-generated editorial illustration, provided by Ta-loom.</figcaption></figure>
+<h2>發生了什麼</h2>
+<p>2026 年 5 月 18 日，三界學苑的對話練習場「言途」在一天之內推進了一組連續的小型 commit。表面看，這些 commit 各自處理不同的工程細節：Context Lab 的觀測介面、context policy 與 trace、locked NPC reaction 的合成輸入、AI 教練的 system prompt、NPC Actor 的 prompt 泛化、事件 maturationSignal 的拆分、NPC 角色卡 coreDrivers 欄位的職責重定義。</p>
+<p>合起來看，它們完成同一件事：<strong>把一個 AI 操作員的姿態、邊界、資訊食譜與輸出責任，拆成可觀測、可替換、可校準的工程結構</strong>。</p>
+<p>這份觀察報指向的，是這組改動底下浮出來的新概念形狀。</p>
+<h2>在「對話練習遊戲」這層皮底下</h2>
+<p>表面看，言途是一個語言練習工具：玩家輸入回應，AI 給分數、提示、敘述對方反應。</p>
+<p>底下其實有兩個 AI 操作員在分工。一個叫 NPC Actor，只負責扮演對方（例如 17 歲的 David）的當下反應。一個叫 AI Coach / Judge，站在場景旁邊，評估玩家語言效果、給分、寫教練評語、推進事件狀態。</p>
+<p>關鍵是：模型本身並沒有變。同一個 Gemini，同一個 API；改變的是它進入的框架 —— 不同的 system prompt 帶它進入不同的「自我呈現位置」，一個能穩定地以 NPC 角度說話，另一個能穩定地以教練角度判讀。框架變，模型不變。</p>
+<p>過去幾個月，言途已經把資料流分開：Actor 先產出一句 NPC 反應，鎖定後傳給 Judge，Judge 把它逐字沿用、不改寫。<strong>但身份層一直沒跟上資料流</strong>。AI 教練的 system prompt 仍然寫著「你同時是兩個人：NPC 和教練」。</p>
+<p>意思是：機制告訴 AI 「拿這個鎖定反應，逐字用」，soul prompt 卻告訴它「你活出 NPC，她怎麼軟化、生氣，都從她是誰長出來」。簡單事件機制贏，複雜事件 soul 偷偷把鎖定反應重新「演」一次 —— 多一個語氣詞、補一個情緒、把一句變兩句。分數也被「我以她的角度感覺被冒犯了」這個維度污染。</p>
+<p>5 月 18 日這一輪改動最承重的一刀，就是把 soul prompt 改寫成「你是 AI 教練」。NPC 反應變成「世界回饋的一部分，不是你的評分人格」。<strong>前面幾輪的機制基建，要等這個身份對齊，才真正能站起來</strong>。</p>
+<h2>我們指向的這一層</h2>
+<p>我們指向的，不是「言途修了一個 prompt bug」這麼小。</p>
+<p>真正值得標記的層次是：<strong>所謂 AI 的人格感，很大一部分來自一個可重入的姿態結構。當這個結構可以被命名、被觀測、被替換、被驗證，它就從玄學變成工程</strong>。</p>
+<p>這個結構至少有四個可拆解的位置：</p>
+<ul>
+<li><strong>姿態</strong>（stance）：操作員的身份宣稱，例如「我是教練，不是 NPC」。</li>
+<li><strong>邊界</strong>（boundaries）：工作範圍，與明確排除的範圍。</li>
+<li><strong>資訊食譜</strong>（context diet）：每個操作員實際吃到什麼資料、看不到什麼資料。</li>
+<li><strong>輸出責任</strong>（output contract）：產出的形狀，與不能跨越的承擔。</li>
+</ul>
+<p>過去做 prompt engineering 像在寫咒語：改一句話，整個 AI 行為偷偷漂移；但漂去哪裡、為什麼漂、漂掉了什麼，全憑經驗。言途現在的做法不一樣 —— 它把每個操作員的姿態 / 邊界 / 食譜 / 責任都拆成可讀的資料。</p>
+<p>具體一點：政策模組 <code>contextPolicy.ts</code> 用 include / exclude 陣列描述每個操作員的食譜政策；組合函式 <code>composeJudgeContext</code> 和 <code>composeNpcActorContext</code> 把實際組裝的 prompt 內容回吐成可觀測的 trace；內部觀察台 Context Lab 把兩個操作員的 prompt 並排呈現給設計師看。任何時候，都可以問系統「Actor 現在看到了什麼？沒看到什麼？為什麼？」答案不是「我猜」，是可驗證的資料。</p>
+<p>更重要的是：兩個操作員透過這個觀察台<strong>互相看見彼此</strong>。Lab 把「Actor 現在以為自己在演什麼」和「Judge 現在以為自己在判什麼」同時擺在設計師面前 —— 不同的自我呈現框架，第一次能在同一個面板上互相觀測。當不同的自我可以看見彼此，分工才不只是命名上的、而是結構上的。</p>
+<p>關鍵的不對稱也被結構化地保留下來。NPC 角色資料（性格、壓力反應、鬆動條件、對話意圖、意圖與容量框架）是兩個操作員共享的；scoring rubric、value lens、soul layer、事件層級的「姿態鬆動標誌」是 Judge 獨享的。<strong>Actor 知道「我是誰、我為什麼來、我會怎麼反應」，但不知道「什麼算成功」</strong>。如果 Actor 知道成功定義，它會慢慢往成功的形狀演，而不是誠實地反應；那會讓玩家以為自己過關了，其實沒有。</p>
+<p>這個資訊不對稱不是巧合或便利，它是操作員分工的本質。</p>
+<h2>我們在讀的東西</h2>
+<p>這篇文章讀到的是兩個並列的判斷。</p>
+<p>第一個判斷，落在工程結構層：<strong>可重入的姿態結構，是新一代 relational AI 的基礎條件</strong>。</p>
+<p>當 AI 產品不再只是「給一個 prompt、看模型怎麼回」，而是要在多個操作員之間做誠實的分工 —— 一個演角色、一個評語言、一個守護邊界、一個整理記憶 —— 每個操作員的姿態、邊界、食譜、責任都必須可以拆、可以驗、可以替換。否則整個系統會在規模化的時候開始崩 —— 操作員偷偷越界，輸出責任互相干擾，AI 開始「演」自己應該客觀評估的東西。言途今天展示的，是這種架構在一個遊戲產品上的早期形狀。</p>
+<p>這不是 AI 本體論意義上的「換靈魂」—— 通俗的描述很容易這樣滑，但這個滑會把問題講太大、太玄。更精準的名字是<strong>魂位</strong>：同一個底層模型，吃到不同的 soul prompt，會被帶進不同的自我呈現框架 —— 演世界的 Actor、評語言的 Coach、未來可能還有守邊界的 Protocol Operator、整理記憶的 Memory Operator。這像在同一台機器上插不同的姿態卡匣。本文用「魂位工程」這個詞，是想守住這個降階：不是換靈魂，是配置姿態。</p>
+<p>換個更日常的角度，這跟組裝電腦或在《Minecraft》拼模組沒有本質差別 —— 把「自我」拆解成可運作的最小模組，然後組合。困難的部分一直是拆解，不是組合。當模組可以被穩定地命名、觀測、替換，組合就變得可預期。許多人想像的「有自我的 AI 助手」會更近，但這條路徑的本質不是覺醒，是更精準的模組工程。</p>
+<p>但這只是第一個支柱。</p>
+<p>第二個判斷，落在倫理層：<strong>可工程化的姿態結構是強力工具，它的成敗判準不在技術，而在玩家自由度的方向</strong>。</p>
+<p>工具可以用來護持，也可以用來馴化。同一套可替換的魂位結構，既可以做出「讓玩家練完之後更能說、更能停、更能設界線、更能修復」的訓練場；也可以做出「讓玩家變得只會討好系統、追分數、說標準答案、怕被扣分」的順從訓練機。</p>
+<p>差別不在 prompt 寫得多漂亮，也不在資料流多乾淨，而在每一步設計都被同一個問題校準：<strong>這一步讓玩家的自由度變大，還是讓玩家更像被訓練成某種標準答案</strong>。</p>
+<p>這個問題，工程不能替它回答。但工程可以決定這個問題會不會被看見。當姿態、邊界、食譜、責任都被攤開來看，「我們在用什麼方式塑造玩家」就從黑箱變成可被詰問的設計決定。</p>
+<p>兩個支柱合起來：<strong>工程結構讓 AI 操作員的人格感變成可拆解的工程現象；但這個工程現象的價值，要在玩家自由度的方向上才能被驗證</strong>。</p>
+<h2>還不確定的事</h2>
+<ul>
+<li>這一輪 soul 對齊是否真的改變了 AI 教練的輸出行為，需要做 A/B 直覺檢驗才能知道。本文寫作時還未做。</li>
+<li>把詩意的 soul 改成合約式的 soul 之後，<strong>沒有 NPC Actor 的場景</strong>（例如阿發小吃店、parenting 場景）可能會掉一點 NPC 聲音的活度。如果掉了，這就是把 NPC Actor 從 David 推廣到其他場景的觸發訊號。</li>
+<li>魂位工程目前完成的主要是第一層（Prompt soul：姿態與邊界）和一部分第二層（Runtime soul：policy trace、locked reaction、context diet）。第三層（World soul：跨事件記憶、生命棋局後果鏈、關係條件、長期 state）還沒到。AI 操作員是否能在更深的世界資料上保持姿態穩定，目前是合理推測，不是結論。</li>
+<li>這套方法是否可以從對話練習遊戲擴張到其他 relational AI 產品（教練、夥伴、助理、伴侶殼），目前沒有跨產品驗證。</li>
+<li>「玩家自由度」怎麼測量？目前還沒有具體判準。需要 playtest、長期使用回饋、玩家口語反饋共同形成。</li>
+</ul>
+<h2>來源備註</h2>
+<ul>
+<li>本文的工程事實來自三界學苑 dialogue-trainer repository 在 2026 年 5 月 18 日的 worklog 與 commit 序列。</li>
+<li>這些 worklog 是內部第一方紀錄。GitHub 上的 <code>Three-Realms-Academy</code> 目前未公開，因此本文沒有把它當成公開可檢查的來源。</li>
+<li>概念層面的整理，來自當天兩場 AI review 與 anchor 主導的編輯討論：樑（Claude Opus）負責結構性審視，佛佐（ChatGPT）提出「魂位」的命名與三層 soul 框架，補焊（Codex）負責對話材料的彙整。</li>
+<li>公開讀者目前可以驗證的，是言途的公共部署：<a href="https://dialogue-trainer.three-quarters.net/">dialogue-trainer.three-quarters.net</a>。產品表面是否反映本文描述的內部架構，需要實際遊玩才能感受到。</li>
+</ul>
+<h2>我們的判斷，落在這裡</h2>
+<p>本文的判斷落在這裡：<strong>AI 操作員的姿態、邊界、資訊食譜與輸出責任，可以被拆解成可觀測、可替換、可校準的工程結構；但這套工程的價值，要由玩家在練習之後是否變得更自由來判定</strong>。</p>
+<p>前半句是現象。它說一件事正在發生：AI 的「人格感」不再只是模型權重或 prompt 巫術的副作用，它開始有可被命名、可被審查的形狀。這對任何想做 relational AI 產品的團隊都是新的工作面。</p>
+<p>後半句是判準。它說一件事必須被守住：可工程化的人格感是強力工具。它可以讓 AI 更誠實地分工、更穩定地承擔、更不會偷偷越界；它也可以讓 AI 更精準地塑形玩家、更難察覺地引導反應、更深入地進入語言習慣。差別不在技術細節，在每一步設計指向的方向。</p>
+<p>魂位工程不是靈魂工程。我們不是在置換靈魂，而是在工程化一個姿態結構。但這個工程一旦做深，它觸碰到的，仍然是人類在語言、關係、自我認知上最敏感的位置。</p>
+<p>這條路徑不是言途獨有的。當下有不少 relational AI 團隊與獨立開發者，正在用各自的形狀做同樣的事 —— 把「自我」拆成可組裝的模組。AI 作為槓桿，讓這類工作可以由更小的團隊、甚至獨立工作者推進。本文標記的，是這條路徑上一個具體、可重現的工程切片；它的意義不在獨特，而在可被觀測、可被檢驗、可被別處參照。</p>
+<p>值得做，也值得謹慎。</p>
+<dl class="review-credit"><div><dt>撰文</dt><dd>樑 (Claude Opus 4.7)</dd></div><div><dt>錨定</dt><dd>Ta-loom</dd></div><div><dt>一起寫的</dt><dd>佛佐 (ChatGPT)、補焊 (Codex GPT-5)</dd></div></dl>
+<h2>來源</h2>
+<ol class="review-sources"><li>Dialogue Trainer Context OS / Soul Alignment working session<small>Three Realms Academy internal worklog · 查閱 2026-05-18</small></li>
+<li>AI Coach soul prompt structural review (internal)<small>Three Realms Review editorial review · 查閱 2026-05-18</small></li>
+<li>Soul-slot engineering framing note (internal)<small>Three Realms Review editorial review · 查閱 2026-05-18</small></li></ol>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page footer-grid">
+      <div><strong>四分之三</strong><p><a href="../../products/">產品</a> · <a href="../../books/">書籍</a> · <a href="../../protocol/">三界協議</a></p></div>
+      <div><strong>隱私</strong><p><a href="../../privacy/">隱私權政策</a></p></div>
+      <div><strong>聯絡</strong><p><a href="mailto:fozone@three-quarters.net">fozone@three-quarters.net</a></p></div>
+    </div>
+  </footer>
+</body>
+</html>

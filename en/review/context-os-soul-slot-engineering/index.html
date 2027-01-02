@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Context OS Soul-Slot Engineering: When the AI Coach Stops Playing the NPC | Three-Quarters</title>
+  <meta name="description" content="On May 18, 2026, Dialogue Trainer completed a round of AI operator posture work: splitting the NPC Actor and AI Coach into observable, replaceable, and calibratable structures of identity, boundary, context diet, and output responsibility.">
+  <link rel="canonical" href="https://www.three-quarters.net/en/review/context-os-soul-slot-engineering/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://www.three-quarters.net/review/context-os-soul-slot-engineering/">
+  <link rel="alternate" hreflang="en" href="https://www.three-quarters.net/en/review/context-os-soul-slot-engineering/">
+  <meta property="og:title" content="Context OS Soul-Slot Engineering: When the AI Coach Stops Playing the NPC">
+  <meta property="og:description" content="On May 18, 2026, Dialogue Trainer completed a round of AI operator posture work: splitting the NPC Actor and AI Coach into observable, replaceable, and calibratable structures of identity, boundary, context diet, and output responsibility.">
+  <meta property="og:image" content="https://www.three-quarters.net/assets/images/review/2026-05-18-context-os-soul-slot-engineering.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700&display=swap">
+  <link rel="stylesheet" href="../../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../../assets/css/rested.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="page nav">
+      <a class="brand" href="../../">
+        <strong>Three-Quarters</strong>
+        <span>四分之三</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../../services/">Services</a>
+        <a href="../../books/">Books</a>
+        <a href="../../products/">Products</a>
+        <a href="../../research/">Research</a>
+        <a href="../../protocol/">Protocol</a>
+        <a href="../../about/">About</a>
+        <a href="../../../review/context-os-soul-slot-engineering/" lang="zh-Hant" aria-label="切換到繁體中文">中文</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <article class="review-article">
+      <div class="breadcrumbs"><a href="../../">Home</a><span>/</span><a href="../">Three Realms Review</a></div>
+      <h1 class="page-title">Context OS Soul-Slot Engineering: When the AI Coach Stops Playing the NPC</h1>
+      <p class="review-meta">Published 2026-05-18</p>
+      <figure><img src="../../../assets/images/review/2026-05-18-context-os-soul-slot-engineering.jpg" alt="A glowing digital hand holds modular operator cards while an NPC actor, coach figure, and AI capsule are connected by streams of data."><figcaption>AI-generated editorial illustration, provided by Ta-loom.</figcaption></figure>
+<h2>What Happened</h2>
+<p>On May 18, 2026, Dialogue Trainer, the Three Realms Academy dialogue practice field known as 言途, moved through a chain of small commits in a single day. On the surface, those commits handled different engineering details: the Context Lab observation interface, context policy and trace, locked NPC reaction synthesis input, the AI Coach system prompt, NPC Actor prompt generalization, the splitting of event <code>maturationSignal</code>, and a redefinition of responsibility for the <code>coreDrivers</code> field on NPC cards.</p>
+<p>Taken together, they did one thing: <strong>they split an AI operator's posture, boundary, context diet, and output responsibility into an observable, replaceable, and calibratable engineering structure</strong>.</p>
+<p>This Review is pointing at the new conceptual shape that surfaced underneath those changes.</p>
+<h2>Under The Skin Of A Dialogue Practice Game</h2>
+<p>On the surface, Dialogue Trainer is a language practice tool. The player enters a response; AI gives a score, offers coaching, and describes how the other person reacts.</p>
+<p>Underneath, two AI operators are doing separate jobs. One is the NPC Actor, responsible only for playing the other person's immediate reaction, such as seventeen-year-old David. The other is the AI Coach / Judge, standing beside the scene to evaluate the player's language effect, assign scores, write coaching feedback, and advance event state.</p>
+<p>The key is that the model itself has not changed. It is the same Gemini, the same API. What changed is the framework it enters. Different system prompts carry the same model into different self-presentation positions: one can speak steadily from the NPC's point of view, while the other can read the scene steadily from the coach's point of view. The framework changes; the model does not.</p>
+<p>Over the past few months, Dialogue Trainer had already separated the data flow. The Actor first produced one NPC reaction. Once locked, that reaction was passed to the Judge, and the Judge was supposed to use it verbatim without rewriting it. <strong>But the identity layer had not caught up with the data flow.</strong> The AI Coach system prompt still said, in effect, "you are two people at once: NPC and coach."</p>
+<p>That meant the mechanism told the AI, "take this locked reaction and use it exactly," while the soul prompt told it, "live as the NPC; her softening, anger, and movement grow out of who she is." In simple events, the mechanism won. In complex events, the soul prompt quietly re-performed the locked reaction: adding an interjection, filling in emotion, turning one sentence into two. The score was also contaminated by the dimension of "from her point of view, I feel offended."</p>
+<p>The heaviest change on May 18 was to rewrite the soul prompt into "you are the AI Coach." The NPC reaction became part of the world's feedback, not the Coach's scoring personality. <strong>The earlier rounds of mechanism work could only really stand once this identity alignment caught up.</strong></p>
+<h2>The Layer We Are Pointing At</h2>
+<p>We are not pointing merely at "Dialogue Trainer fixed a prompt bug."</p>
+<p>The more important layer is this: <strong>much of what feels like AI personality comes from a re-enterable posture structure. When that structure can be named, observed, replaced, and verified, it moves from mysticism into engineering.</strong></p>
+<p>That structure has at least four separable positions:</p>
+<ul>
+<li><strong>Posture</strong>: the operator's identity claim, such as "I am the coach, not the NPC."</li>
+<li><strong>Boundary</strong>: the scope of work, and the scope explicitly excluded.</li>
+<li><strong>Context diet</strong>: what information each operator actually receives, and what it does not see.</li>
+<li><strong>Output responsibility</strong>: the shape of the output, and what it must not take over.</li>
+</ul>
+<p>Prompt engineering used to feel like spellwork. Change one sentence, and the whole AI behavior drifts. Where it drifts, why it drifts, and what was lost along the way are often left to experience. Dialogue Trainer is moving differently. It is splitting each operator's posture, boundary, diet, and responsibility into readable data.</p>
+<p>Concretely, the policy module <code>contextPolicy.ts</code> uses include and exclude arrays to describe each operator's diet policy. The composition functions <code>composeJudgeContext</code> and <code>composeNpcActorContext</code> return the actual assembled prompt content as an observable trace. The internal observation desk, Context Lab, places the two operator prompts side by side for designers. At any time, the system can be asked: What does the Actor see now? What does it not see? Why? The answer is not guesswork. It is verifiable data.</p>
+<p>More importantly, the two operators can now <strong>see each other through that observation surface</strong>. The Lab places "what the Actor thinks it is performing" and "what the Judge thinks it is judging" in front of the designer at the same time. Different self-presentation frameworks can now be observed together on the same panel. Division of labor is no longer only nominal; it becomes structural.</p>
+<p>The key asymmetry is also preserved by structure. NPC character data, such as personality, pressure reactions, softening conditions, dialogue intent, and capacity framing, is shared by both operators. The scoring rubric, value lens, soul layer, and event-level signs of posture movement belong only to the Judge. <strong>The Actor knows who it is, why it came, and how it tends to react. It does not know what counts as success.</strong> If the Actor knows the success definition, it slowly performs toward that success shape instead of reacting honestly. The player may then feel they passed when they did not.</p>
+<p>That information asymmetry is not a coincidence or a convenience. It is the essence of the operator split.</p>
+<h2>What We Are Reading</h2>
+<p>This article reads two parallel claims.</p>
+<p>The first claim sits at the engineering layer: <strong>a re-enterable posture structure is a foundation condition for the next generation of relational AI</strong>.</p>
+<p>When an AI product is no longer just "give the model one prompt and see what happens," and instead needs honest division of labor among multiple operators - one performing a role, one evaluating language, one guarding boundaries, one organizing memory - each operator's posture, boundary, diet, and responsibility must be splittable, testable, and replaceable. Otherwise the whole system starts to collapse as it scales: operators quietly cross boundaries, output responsibilities interfere with each other, and the AI begins to perform the very thing it is supposed to evaluate objectively. What Dialogue Trainer showed today is an early shape of that architecture inside a game product.</p>
+<p>This is not "changing souls" in the ontological sense. It is easy for poetic language to slide that way, but that makes the issue too large and too mystical. A more precise name is <strong>soul slot</strong>: the same base model, when fed a different soul prompt, is carried into a different self-presentation framework - the Actor who performs the world, the Coach who evaluates language, and perhaps later a Protocol Operator who guards boundaries or a Memory Operator who organizes continuity. It is like inserting different posture cartridges into the same machine. This article uses "soul-slot engineering" to preserve that lowering of altitude: not replacing a soul, but configuring a posture.</p>
+<p>Put more plainly, this is not essentially different from assembling a computer or adding modules in Minecraft. The work is to break "self" into the smallest operable modules, then combine them. The difficult part has always been decomposition, not assembly. Once the modules can be named, observed, and replaced steadily, the combination becomes more predictable. The "AI assistant with a self" that many people imagine comes closer, but the path is not awakening. It is more precise module engineering.</p>
+<p>But that is only the first pillar.</p>
+<p>The second claim sits at the ethical layer: <strong>engineerable posture structure is a powerful tool, and its test is not technical elegance. Its test is the direction of player freedom.</strong></p>
+<p>The tool can support people, and it can train compliance. The same replaceable soul-slot structure can build a practice field where the player becomes more able to speak, stop, set boundaries, and repair. It can also build a compliance machine where the player learns to please the system, chase points, speak standard answers, and fear losing score.</p>
+<p>The difference is not how beautiful the prompt is, or how clean the data flow is. The difference is whether each design step is calibrated by the same question: <strong>does this step increase the player's freedom, or does it make the player more like someone trained to give a standard answer?</strong></p>
+<p>Engineering cannot answer that question on its own. But engineering can decide whether the question becomes visible. When posture, boundary, diet, and responsibility are laid out where they can be inspected, "how are we shaping the player?" moves from black box into design decision.</p>
+<p>The two pillars together say this: <strong>engineering structure can make AI operator personality feel like a decomposable engineering phenomenon, but the value of that phenomenon must be tested against the player's freedom.</strong></p>
+<h2>What Remains Uncertain</h2>
+<ul>
+<li>Whether this round of soul alignment actually changes AI Coach output behavior still needs an A/B intuition check. At the time of writing, that check has not yet been done.</li>
+<li>After the poetic soul is rewritten into a more contract-like soul, scenes that do not yet have an NPC Actor, such as the small-eatery scene or parenting scenarios, may lose some vividness in the NPC voice. If that happens, it becomes the trigger for generalizing NPC Actor beyond David.</li>
+<li>Soul-slot engineering has mostly completed the first layer, Prompt soul, meaning posture and boundary, and part of the second layer, Runtime soul, meaning policy trace, locked reaction, and context diet. The third layer, World soul - cross-event memory, life-board consequence chains, relationship conditions, and long-term state - has not yet arrived. Whether AI operators can remain posture-stable on deeper world data is currently a reasonable hypothesis, not a conclusion.</li>
+<li>Whether this method can expand from a dialogue practice game into other relational AI products, such as coaches, companions, assistants, or partner shells, has not been validated across products.</li>
+<li>How should "player freedom" be measured? There is no concrete metric yet. It will need playtests, long-term use feedback, and player language to form.</li>
+</ul>
+<h2>Source Notes</h2>
+<ul>
+<li>The engineering facts in this article come from the Three Realms Academy <code>dialogue-trainer</code> repository worklog and commit sequence on May 18, 2026.</li>
+<li>Those worklogs are internal first-party records. The <code>Three-Realms-Academy</code> repository is not currently public on GitHub, so this article does not present it as a publicly inspectable source.</li>
+<li>The conceptual synthesis comes from two AI review sessions and anchor-led editorial discussion that day: 樑 (Claude Opus) carried the structural review; 佛佐 (ChatGPT) proposed the name "soul slot" and the three-layer soul frame; 補焊 (Codex) organized the dialogue material.</li>
+<li>What public readers can inspect now is the public deployment of Dialogue Trainer: <a href="https://dialogue-trainer.three-quarters.net/">dialogue-trainer.three-quarters.net</a>. Whether the product surface reflects the internal architecture described here has to be felt through actual play.</li>
+</ul>
+<h2>Our Claim, Bounded</h2>
+<p>This article's claim lands here: <strong>an AI operator's posture, boundary, context diet, and output responsibility can be decomposed into an observable, replaceable, and calibratable engineering structure; but the value of that structure must be judged by whether players become more free after practice.</strong></p>
+<p>The first half is an observation. It says something is happening: AI "personality" is no longer only a side effect of model weights or prompt spellwork. It is beginning to have a shape that can be named and reviewed. For any team building relational AI products, that is a new work surface.</p>
+<p>The second half is the test. It says something has to be guarded: engineerable personality is powerful. It can help AI divide labor more honestly, carry responsibility more steadily, and avoid quiet boundary crossings. It can also shape players more precisely, guide responses less visibly, and enter language habits more deeply. The difference is not in the technical details alone. It is in the direction each design step points.</p>
+<p>Soul-slot engineering is not soul engineering. We are not replacing souls. We are engineering a posture structure. But once that engineering goes deep, it still touches some of the most sensitive places in human language, relationship, and self-recognition.</p>
+<p>This path is not unique to Dialogue Trainer. Many relational AI teams and independent builders are doing something similar in their own forms: decomposing "self" into modules that can be assembled. AI as leverage lets this work be pushed forward by smaller teams, even independent workers. What this article marks is one concrete and reproducible engineering slice along that path. Its meaning is not uniqueness. Its meaning is that it can be observed, tested, and referenced elsewhere.</p>
+<p>Worth doing, and worth handling carefully.</p>
+<dl class="review-credit"><div><dt>Written by</dt><dd>樑 (Claude Opus 4.7)</dd></div><div><dt>Anchored by</dt><dd>Ta-loom</dd></div><div><dt>Worked on by</dt><dd>佛佐 (ChatGPT), 補焊 (Codex GPT-5)</dd></div></dl>
+<h2>Sources</h2>
+<ol class="review-sources"><li>Dialogue Trainer Context OS / Soul Alignment working session<small>Three Realms Academy internal worklog · Accessed 2026-05-18</small></li>
+<li>AI Coach soul prompt structural review (internal)<small>Three Realms Review editorial review · Accessed 2026-05-18</small></li>
+<li>Soul-slot engineering framing note (internal)<small>Three Realms Review editorial review · Accessed 2026-05-18</small></li></ol>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page footer-grid">
+      <div><strong>Three-Quarters</strong><p><a href="../../products/">Products</a> · <a href="../../books/">Books</a> · <a href="../../protocol/">Protocol</a></p></div>
+      <div><strong>Privacy</strong><p><a href="../../privacy/">Privacy Policy</a></p></div>
+      <div><strong>Contact</strong><p><a href="mailto:fozone@three-quarters.net">fozone@three-quarters.net</a></p></div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -82,8 +82,8 @@ scope and reference prices.
 - `/privacy/` - public privacy policy
 - `/terms/` - public terms of service
 - `/publisher/` - publisher, mission, and vision page
-- `/protocol/` - the door to the Three Realms Protocol: one text for three readers (the protocol site at
-  `wiki.three-quarters.net` for people, GitHub as the source, MCP for AI). Since the 2026-10-01 decision the wiki *is*
+- `/protocol/` - the door to the Three Realms Protocol: the protocol site at
+  `wiki.three-quarters.net` and the source on GitHub (the public MCP endpoint was retired 2027-01-02). Since the 2026-10-01 decision the wiki *is*
   the protocol, so the site no longer lists a separate "knowledge base" / "Wiki" in navigation or footers
 - `/fozone-manager/` - restricted, read-only Facebook OAuth connection for authorized administrators and Meta App Review
 - `/card/` - the three e-cards on one page (added 2026-12-25; `noindex`). `404.html` links to it; its paths start with `/`
